@@ -31,10 +31,13 @@ findPrime.addEventListener("submit", function(e) {
 
 function find(input) {
     let result = [];
-    for (let i = 2; i <= input; i++) {
+    let i = 2; 
+    while (i <= input) {
         if (check(i)) {
             result.push(i);
         }
+        i++;
     }
+
     return result;
 }
